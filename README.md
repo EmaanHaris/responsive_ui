@@ -1,3 +1,3 @@
 # responsive_ui
 
-A new Flutter project.
+Practice for creating responsive UI using media query
